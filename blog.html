@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>Crítica Cinéfila: Interestelar</title>
+</head>
+
+<body>
+    <header>
+        <div class="box1">
+            <h1>Crítica Cinéfila</h1>
+            <nav class="nav-container">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#avaliacoes-topo">Avaliações</a></li>
+                    <li><a href="#info-filme">Sobre</a></li>
+                </ul>
+        </div>
+    </header>
+    <nav class="sobre">
+        <ul>
+            <li><a href="#">2014</a></li>
+            <li><a href="#">10</a></li>
+            <li><a href="#">2h 49m</a></li>
+        </ul>
+        <div class="rating-container">
+            <div class="stars-outer">
+                <div class="stars-inner"></div>
+            </div>
+            <span class="number-rating">4.9</span>
+        </div>
+    </nav>
+    <div class="info-adicional">
+        <p>Direção: <span class="valor-info">Christopher Nolan</span></p>
+        <p>Gênero: <span class="valor-info">Ficção Científica, Aventura</span></p>
+    </div>
+    </nav>
+
+    <div class="titulo">
+        <img src="imagens-interestelar/logo.webp" alt="Logo Interestelar" class="logo-filme">
+    </div>
+
+    <div class="carrossel">
+        <input type="radio" name="slide" id="slide1" checked>
+        <input type="radio" name="slide" id="slide2">
+        <input type="radio" name="slide" id="slide3">
+
+        <div class="arrows">
+            <label for="slide1" class="arrow prev prev-2"></label>
+            <label for="slide2" class="arrow prev prev-3"></label>
+
+            <label for="slide2" class="arrow next next-1"></label>
+            <label for="slide3" class="arrow next next-2"></label>
+        </div>
+
+        <div class="slides">
+
+            <div class="slide" id="info-filme">
+                
+            </div>
+            <div class="slide">
+                <img src="imagens-interestelar/imagem2.jpeg" alt="Imagem 2">
+            </div>
+            <div class="slide">
+                <img src="imagens-interestelar/imagem3.jpg" alt="Imagem 3">
+            </div>
+        </div>
+
+        <div class="navegacao">
+            <label for="slide1" class="nav-btn"></label>
+            <label for="slide2" class="nav-btn"></label>
+            <label for="slide3" class="nav-btn"></label>
+        </div>
+    </div>
+
+    <div class="descricao">
+        <h1>As reservas naturais da Terra estão chegando ao fim e um grupo de astronautas recebe a missão de verificar
+            possíveis planetas para receberem a população mundial, possibilitando a continuação da espécie. Cooper é
+            chamado para liderar o grupo e aceita a missão sabendo que pode nunca mais ver os filhos. Ao lado de Brand,
+            Jenkins e Doyle, ele seguirá em busca de um novo lar.</h1>
+    </div>
+    </nav>
+
+    <div class="comentarios-secao" id="avaliacoes-topo">
+        <h2>Críticas Populares</h2>
+    </div>
+
+    <div class="adicionar-comentario-card">
+        <div class="rating-input">
+            <label>Avaliação:</label>
+            <div class="stars-for-input">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+        </div>
+        <textarea placeholder="Compartilhe sua opinião sobre o filme..." rows="3"></textareaj>
+        <button class="btn-comentar">Comentar</button>
+    </div>
+
+    <div class="card-comentario">
+        <div class="info-usuario">
+            <span class="nome-usuario">@Astro_Ana</span>
+            <span class="rating-comentario">
+                <span class="estrelas-cheias-comentario" style="width: 98%;"></span>
+            </span>
+            <span class="likes"><i class="fa-solid fa-heart"></i> 35.060</span>
+        </div>
+        <p class="texto-comentario">A física, a música, o amor que transcende a dimensão. Nolan, você
+            fez de novo. Simplesmente o ápice da ficção científica.</p>
+    </div>
+    <div class="card-comentario">
+        <div class="info-usuario">
+            <span class="nome-usuario">@Tempus_Fugit</span>
+            <span class="rating-comentario">
+                <span class="estrelas-cheias-comentario" style="width: 90%;">
+                </span>
+            </span>
+            <span class="likes"><i class="fa-solid fa-heart"></i> 28.100</span>
+        </div>
+        <p class="texto-comentario">A cena da onda gigante em Miller's Planet me causou ansiedade real. Visualmente
+            deslumbrante, mas emocionalmente devastador.</p>
+    </div>
+    <div class="card-comentario">
+        <div class="info-usuario">
+            <span class="nome-usuario">@Gravity_Seeker</span>
+            <span class="rating-comentario">
+                <span class="estrelas-cheias-comentario" style="width: 100%;"></span>
+            </span>
+            <span class="likes"><i class="fa-solid fa-heart"></i> 41.366</span>
+        </div>
+        <p class="texto-comentario">A física, a trilha sonora de Hans Zimmer e o coração da história (o
+            amor entre pai e filha) se unem para criar uma experiência transcendental. É o ápice da ficção
+            científica moderna. Nolan fez história.</p>
+    </div>
+    <div class="card-comentario">
+        <div class="info-usuario">
+            <span class="nome-usuario">@Cinemaniaco</span>
+            <span class="rating-comentario">
+                <span class="estrelas-cheias-comentario" style="width: 70%;"></span>
+            </span>
+            <span class="likes"><i class="fa-solid fa-heart"></i> 20.076</span>
+        </div>
+        <p class="texto-comentario">Visualmente incrível, como esperado. As atuações são sólidas. No
+            entanto, o filme tem uns 30 minutos a mais do que precisava. A explicação científica de alguns conceitos
+            quebra o ritmo. É um espetáculo que te faz pensar demais.</p>
+    </div>
+    <div class="card-comentario">
+        <div class="info-usuario">
+            <span class="nome-usuario">@SciFi_Purist</span>
+            <span class="rating-comentario">
+                <span class="estrelas-cheias-comentario" style="width: 40%;"></span>
+            </span>
+            <span class="likes"><i class="fa-solid fa-heart"></i> 14.994</span>
+        </div>
+        <p class="texto-comentario">Prometeu uma experiência baseada na ciência, mas entregou uma lição
+            de moral clichê sobre o amor salvando o universo. Os diálogos são expositivos e tentam explicar o
+            inexplicável. Decepcionante.</p>
+    </div>
+    <div class="card-comentario">
+        <div class="info-usuario">
+            <span class="nome-usuario">@Terra_Novista</span>
+            <span class="rating-comentario">
+                <span class="estrelas-cheias-comentario" style="width: 80%;"></span>
+            </span>
+            <span class="likes"><i class="fa-solid fa-heart">
+                </i> 29.100</span>
+        </div>
+        <p class="texto-comentario">O filme me agarrou do início ao fim. As imagens do espaço são
+            indescritíveis. Perde uma estrela apenas por causa da reviravolta do Dr. Mann, que achei um pouco
+            forçada e desnecessária para a trama principal.</p>
+    </div>
+    </div>
+    <div class="elencoo">
+        <h2>Elenco Principal</h2>
+
+        <div class="cards-atores">
+            <ul class="atores-lista">
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/cooper.jpeg" height="250px" alt="Murphy" class="ator">
+                        <div class="nome-ator">
+                            <p>Matthew McConaughey</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Cooper</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/amelia.jpeg" height="250px" alt="Amelia" class="ator">
+                        <div class="nome-ator">
+                            <p>Anne Hathaway</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Amelia Brand</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/murphy.jpeg" height="250px" alt="Murphy" class="ator">
+                        <div class="nome-ator">
+                            <p>Jessica Chastain</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Murphy</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/murphy2.jpeg" height="250px" alt="Murphy" class="ator">
+                        <div class="nome-ator">
+                            <p>Mackenzie Foy</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Murphy</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/tom.jpeg" height="250px" alt="Tom" class="ator">
+                        <div class="nome-ator">
+                            <p>Timothée Chalamet</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Tom</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/matt.jpeg" height="250px" alt="Dr.Man" class="ator">
+                        <div class="nome-ator">
+                            <p>Matt Damon</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Dr.Mann</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/professor.jpeg" height="250px" alt="Brand" class="ator">
+                        <div class="nome-ator">
+                            <p>Michael Caine</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Professor Brand</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/donald.jpeg" height="250px" alt="Donald" class="ator">
+                        <div class="nome-ator">
+                            <p>John Lithgow</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Donald</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/romilly.jpeg" height="250px" alt="Romilly" class="ator">
+                        <div class="nome-ator">
+                            <p>David Gyasi</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Romilly</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="item-a">
+                    <div class="box">
+                        <p class="elenco">Interestelar</p>
+                        <img src="imagens-interestelar/murphy3.jpeg" height="250px" alt="Amelia" class="ator">
+                        <div class="nome-ator">
+                            <p>Ellen Burstyn</p>
+                        </div>
+                        <div class="nome-personagem">
+                            <p>Murphy</p>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2025 Crítica Cinéfila. Todos os direitos reservados. | Desenvolvido por Alanis Venerruche de
+                Carvalho</p>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+
+</html>
